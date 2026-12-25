@@ -139,6 +139,45 @@ button[type="submit"]:hover {
   color: #5c6b5c;
 }
 
+/* Okvirček z vremenom – barva glede na stanje (nastavi ga nastaviVreme v app.js) */
+.izlet .vreme {
+  margin-top: 0.6rem;
+  padding: 0.45rem 0.7rem;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.vreme.nalaganje {
+  background: #eef1f4;
+  color: #4a5560;
+}
+
+.vreme.podatki {
+  background: #e4f0e6;
+  color: #1f4a2a;
+}
+
+.vreme.napaka {
+  background: #f8e5e3;
+  color: #b3261e;
+}
+
+.vreme.info {
+  background: #f4f1e4;
+  color: #6b5a1e;
+}
+
+footer {
+  text-align: center;
+  font-size: 0.85rem;
+  color: #5c6b5c;
+  padding: 1.5rem 1rem;
+}
+
+footer a {
+  color: inherit;
+}
+
 .izlet .izbrisi {
   position: absolute;
   top: 0.9rem;

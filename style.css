@@ -1,0 +1,153 @@
+/* Planer izletov – osnovni slog */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #f2f5f1;
+  color: #1f2a1f;
+  line-height: 1.5;
+}
+
+header {
+  background: #2f5d3a;
+  color: #fff;
+  padding: 1.5rem 1rem;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0 0 0.25rem;
+}
+
+header p {
+  margin: 0;
+  opacity: 0.9;
+}
+
+main {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+h2 {
+  font-size: 1.2rem;
+  margin: 1.5rem 0 0.75rem;
+}
+
+/* Bela kartica z obrazcem */
+.kartica {
+  background: #fff;
+  border-radius: 10px;
+  padding: 0.5rem 1.25rem 1.25rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-top: 0.75rem;
+}
+
+input {
+  width: 100%;
+  padding: 0.55rem 0.6rem;
+  margin-top: 0.25rem;
+  border: 1px solid #b9c4b8;
+  border-radius: 6px;
+  font: inherit;
+}
+
+input:focus {
+  outline: 2px solid #4f8a5b;
+  border-color: #4f8a5b;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+}
+
+button[type="submit"] {
+  margin-top: 0.5rem;
+  padding: 0.6rem 1.2rem;
+  background: #2f5d3a;
+  color: #fff;
+  font-weight: 600;
+}
+
+button[type="submit"]:hover {
+  background: #244a2e;
+}
+
+/* Sporočilo pod obrazcem: rdeče za napako, zeleno za uspeh */
+.sporocilo {
+  min-height: 1.5em;
+  margin: 0.75rem 0 0;
+}
+
+.sporocilo.napaka {
+  color: #b3261e;
+  font-weight: 600;
+}
+
+.sporocilo.uspeh {
+  color: #2f5d3a;
+}
+
+/* Seznam izletov */
+.prazno {
+  color: #5c6b5c;
+}
+
+.seznam {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.izlet {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 0.75rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  position: relative;
+}
+
+.izlet h3 {
+  margin: 0 0 0.25rem;
+  padding-right: 5rem; /* prostor za gumb Izbriši */
+}
+
+.izlet p {
+  margin: 0.15rem 0;
+}
+
+.izlet .podatki {
+  color: #4a5a4a;
+}
+
+.izlet .opomba {
+  font-style: italic;
+  color: #5c6b5c;
+}
+
+.izlet .izbrisi {
+  position: absolute;
+  top: 0.9rem;
+  right: 1rem;
+  padding: 0.3rem 0.7rem;
+  background: #f4e3e1;
+  color: #b3261e;
+}
+
+.izlet .izbrisi:hover {
+  background: #ebcdc9;
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planer izletov</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Planer izletov</h1>
+    <p>Zapiši si načrtovane izlete in pohode ter preveri vremensko napoved za dan izleta.</p>
+  </header>
+
+  <main>
+    <!-- Obrazec za nov izlet. "novalidate" izklopi privzeto preverjanje brskalnika,
+         ker vnos preverjamo sami v app.js (funkcija preveriVnos). -->
+    <section class="kartica">
+      <h2>Nov izlet</h2>
+      <form id="obrazec" novalidate>
+        <label for="naziv">Naziv izleta</label>
+        <input id="naziv" type="text" maxlength="60" placeholder="npr. Pohod na Pohorje">
+
+        <label for="kraj">Kraj</label>
+        <input id="kraj" type="text" maxlength="60" placeholder="npr. Maribor">
+
+        <label for="datum">Datum</label>
+        <input id="datum" type="date">
+
+        <label for="opomba">Opomba (neobvezno)</label>
+        <input id="opomba" type="text" maxlength="100" placeholder="npr. vzemi pohodne palice">
+
+        <!-- Sem app.js izpiše opozorilo ali potrditev. -->
+        <p id="sporocilo" class="sporocilo" role="alert"></p>
+
+        <button type="submit">Dodaj izlet</button>
+      </form>
+    </section>
+
+    <!-- Seznam izletov. Vsebino ustvari app.js (funkcija izrisi). -->
+    <section>
+      <h2>Moji izleti</h2>
+      <p id="prazno" class="prazno">Ni še načrtovanih izletov.</p>
+      <ul id="seznam" class="seznam"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
